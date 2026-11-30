@@ -231,6 +231,32 @@ El panel es una de las 6 partes. Todas hablan con la misma **API** en tiempo rea
 
 <br/>
 
+<!-- ───────────── SCANFORGE ───────────── -->
+
+<a href="https://github.com/fleremiasflemin20-maker/ScanForge"><img src="./assets/destacados/scanforge.gif" width="100%" alt="ScanForge — un escaneo con ruido y un hueco convertido por mesh-prep en una pieza hermética lista para imprimir"/></a>
+
+### 📱 ScanForge Pro — escanea con el iPhone, imprime sin retoques
+
+Convierte el **iPhone** en un escáner 3D para impresión, con las mismas ideas de los escáneres de Creality, Revopoint o Artec: **LiDAR**, la cámara **TrueDepth** (luz estructurada infrarroja) y la cámara de **48 MP**. Cuatro modos de escaneo, exportación en **milímetros reales** y el pipeline **mesh-prep**, que limpia el ruido, completa las zonas sin escanear y **cierra la malla** para abrirla directo en Bambu Studio, Creality Print u OrcaSlicer. El Mac, opcionalmente, reconstruye a calidad máxima.
+
+`Swift` · `SwiftUI` · `ARKit` · `RealityKit Object Capture` · `LiDAR · TrueDepth` · `Python` · `trimesh` · `PyMeshLab` · `manifold3d` · `OpenCV` · `GitHub Actions (Xcode)`
+
+<p align="center">
+  <img src="./assets/destacados/scanforge/modos.jpg" width="32%" alt="Cuatro modos de escaneo"/>
+  <img src="./assets/destacados/scanforge/mesh-prep.jpg" width="32%" alt="Antes y después de mesh-prep"/>
+  <img src="./assets/destacados/scanforge/flujo.jpg" width="32%" alt="Del iPhone al slicer"/>
+<br/>
+<sub><b>4 modos</b>: Objeto Pro, LiDAR Fusión, Micro TrueDepth y Fotos &nbsp;·&nbsp; <b>mesh-prep</b> real: de nube con ruido a STL hermético &nbsp;·&nbsp; <b>Flujo</b> del iPhone a la impresora</sub>
+</p>
+
+<sub>La app compila en GitHub Actions y el pipeline mesh-prep está probado; la prueba de campo en un iPhone real está en curso.</sub>
+
+[![Video](https://img.shields.io/badge/▶_Ver_video-E2479A?style=for-the-badge)](https://fleremiasflemin20-maker.github.io/fleremiasflemin20-maker/assets/destacados/scanforge.mp4)
+[![Instalar](https://img.shields.io/badge/📲_Instalar_en_el_iPhone-FF9F0A?style=for-the-badge)](https://github.com/fleremiasflemin20-maker/ScanForge/blob/main/INSTALAR.md)
+[![Código](https://img.shields.io/badge/📂_Código-1D1D1F?style=for-the-badge&logo=github)](https://github.com/fleremiasflemin20-maker/ScanForge)
+
+<br/>
+
 <!-- ───────────── FLEMIN STUDIO 3D ───────────── -->
 
 <a href="https://flemin-studio-3d.fleremiasflemin.workers.dev/"><img src="./assets/destacados/flemin.gif" width="100%" alt="Flemin Studio 3D — demo en video"/></a>
@@ -329,7 +355,6 @@ Mi portafolio con lenguaje de videojuego: atardecer estilo Vice City, HUD y una 
 | 🏘️ | **Conjuntos App** | Administración de conjuntos residenciales en Ecuador: alícuotas, Decreto 462, garita con QR. | [Demo](https://fleremiasflemin20-maker.github.io/conjuntos-app-demo/) |
 | 🖼️ | **Cuadros 3D Puzzle** | Convierte cualquier imagen en un cuadro en relieve de 4 piezas para imprimir. | [Abrir](https://fleremiasflemin20-maker.github.io/cuadros-3d-puzzle/) |
 | 💧 | **Bomba Tesla HDD** | Bomba sin álabes con platos de disco duro reciclado. Modelo paramétrico y visor 3D. | [Abrir](https://fleremiasflemin20-maker.github.io/bomba-tesla-hdd/) |
-| 📱 | **ScanForge** | Escanea con el iPhone, reconstruye en 3D en el Mac e imprime sin retoques. | [Código](https://github.com/fleremiasflemin20-maker/ScanForge) |
 
 
 ## 🚀 Sitios cinematográficos
@@ -460,6 +485,8 @@ Archipiélago de fantasía renderizado solo con caracteres ASCII. Motor propio, 
 
 ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
+![SwiftUI](https://img.shields.io/badge/SwiftUI-0D96F6?style=flat-square&logo=swift&logoColor=white)
 
 **IA**
 
