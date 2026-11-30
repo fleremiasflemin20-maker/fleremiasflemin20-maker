@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Lenin%20Bonilla&fontSize=42&fontColor=ffffff&animation=twinkling&desc=Ingeniero%20en%20Software%20%C2%B7%20Adm.%20de%20Empresas%20Hoteleras%20y%20Tur%C3%ADsticas&descAlignY=65&descSize=15&fontAlignY=35" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1200&color=888888&center=true&vCenter=true&width=650&lines=Encaja+Studio%3A+apps+m%C3%B3viles+como+un+rompecabezas;Flemin+Studio+3D%3A+modelos+3D+listos+para+imprimir;Biblioteca+3D%3A+tienda+de+modelos+con+visor+3D;Sitios+cinematogr%C3%A1ficos+con+Three.js+y+GSAP;Productos+reales%3A+PMS%2C+APIs+y+apps+m%C3%B3viles" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1200&color=888888&center=true&vCenter=true&width=650&lines=Encaja+Studio%3A+apps+m%C3%B3viles+como+un+rompecabezas;Plano+Vivo%3A+del+plano+al+3D+amueblado+con+IA;VeriQ%3A+QA+y+ciberseguridad+con+Kali+Linux;Flemin+Studio+3D%3A+modelos+3D+listos+para+imprimir;Biblioteca+3D%3A+tienda+de+modelos+con+visor+3D;Sitios+cinematogr%C3%A1ficos+con+Three.js+y+GSAP;Productos+reales%3A+PMS%2C+APIs+y+apps+m%C3%B3viles" alt="typing" />
 
 <br/>
 
@@ -18,7 +18,7 @@
 
 ## 🆕 Lo nuevo
 
-<sub>Cuatro productos lanzados este mes. Los GIF son grabaciones reales de cada sitio en vivo — toca cualquiera para abrirlo.</sub>
+<sub>Productos lanzados estos meses. Los GIF son grabaciones reales de cada producto — toca cualquiera para abrirlo.</sub>
 
 <!-- ───────────── ENCAJA STUDIO ───────────── -->
 
@@ -45,69 +45,55 @@ Constructor de apps móviles **sin programar**: arrastras piezas al teléfono y 
 
 <br/>
 
-<!-- ───────────── FLEMIN STUDIO 3D ───────────── -->
+<!-- ───────────── PLANO VIVO ───────────── -->
 
-<a href="https://flemin-studio-3d.fleremiasflemin.workers.dev/"><img src="./assets/destacados/flemin.gif" width="100%" alt="Flemin Studio 3D — demo en video"/></a>
+<a href="https://plano-vivo.fleremiasflemin.workers.dev/"><img src="./assets/destacados/plano-vivo.gif" width="100%" alt="Plano Vivo — demo en video: del plano al 3D amueblado con IA"/></a>
 
-### ✂️ Flemin Studio 3D — tu modelo, en piezas perfectas para imprimir
+### 📐 Plano Vivo by Flemin — del plano al 3D amueblado con IA
 
-Motor de separación para impresión 3D que corre **entero en el navegador**. Abres un 3MF, GLB o STL y en segundos lo tienes partido en piezas cerradas: **por colores**, con **cortes y conectores**, incrustaciones y todo ordenado en la cama de tu impresora. Tus archivos nunca salen de tu computadora.
+Subes la foto o el PDF de un plano y en segundos tienes el **modelo 3D con medidas reales**: muros con su grosor, puertas, ventanas y escaleras. Lo **amuebla una IA con criterio de diseñador** (nada en el giro de las puertas ni tapando ventanas), le pides cambios escribiendo o con la voz, lo conviertes en una **foto realista** para el cliente y lo **recorres por dentro**. Para arquitectos e ingenieros: ejes, columnas, cómputos métricos y exportación a **DXF, GLB y CSV**. El plano se procesa en tu equipo.
 
-`Three.js` · `Cloudflare Workers` · `3MF multicolor` · `STL por pieza` · `Bambu / Orca / CrealityPrint`
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/fleremiasflemin20-maker/flemin-studio-3d-web/main/promo/portada.png" width="32%" alt="Portada"/>
-  <img src="https://raw.githubusercontent.com/fleremiasflemin20-maker/flemin-studio-3d-web/main/promo/separador.png" width="32%" alt="Separador"/>
-  <img src="https://raw.githubusercontent.com/fleremiasflemin20-maker/flemin-studio-3d-web/main/promo/editor.png" width="32%" alt="Editor"/>
-<br/>
-<sub><b>Un clic</b>, cada color una pieza &nbsp;·&nbsp; <b>Cortes</b> con conectores &nbsp;·&nbsp; <b>Editor 3D</b> y plantillas</sub>
-</p>
-
-[![Abrir](https://img.shields.io/badge/🚀_Abrir_el_Studio-FF6A13?style=for-the-badge)](https://flemin-studio-3d.fleremiasflemin.workers.dev/)
-[![Video](https://img.shields.io/badge/▶_Ver_video-FFC23D?style=for-the-badge)](https://fleremiasflemin20-maker.github.io/fleremiasflemin20-maker/assets/destacados/flemin.mp4)
-[![Web](https://img.shields.io/badge/📂_Página_del_proyecto-1D1D1F?style=for-the-badge&logo=github)](https://github.com/fleremiasflemin20-maker/flemin-studio-3d-web)
-![Privado](https://img.shields.io/badge/motor-privado-30363d?style=for-the-badge)
-
-<br/>
-
-<!-- ───────────── BIBLIOTECA 3D ───────────── -->
-
-<a href="https://fleremiasflemin20-maker.github.io/biblioteca-3d/"><img src="./assets/destacados/biblioteca-recorrido.gif" width="100%" alt="Biblioteca 3D — recorrido en video por la tienda, la ficha, la historia de Goku y el Modo manos"/></a>
-
-### 🗿 Biblioteca 3D — la tienda de figuras que se juega como un videojuego
-
-**160 figuras en 15 secciones** que eliges como en una pantalla de selección de personajes: la pieza gira en 3D sobre su pedestal, la ves con **textura, arcilla o malla**, y la pides por **WhatsApp, Instagram o Telegram**. Las figuras de Dragon Ball tienen además **su propia historia** contada con scroll, y con el **Modo manos** la agarras con la cámara como si ya la tuvieras impresa.
-
-`React` · `Three.js` · `React Three Fiber` · `GSAP` · `MediaPipe` · `Vite` · `Tailwind` · `Cloudflare Workers`
+`JavaScript (ES modules)` · `Three.js` · `Cloudflare Workers` · `D1` · `Workers AI: Llama 4 Scout · Mistral Small 3.1 · FLUX.2` · `Python (OCR · IFC)` · `Playwright` · `GitHub Actions`
 
 <p align="center">
-  <img src="./assets/destacados/biblioteca/seleccion.jpg" width="32%" alt="Pantalla de selección"/>
-  <img src="./assets/destacados/biblioteca/ficha-su-historia.jpg" width="32%" alt="Ficha con botón Su historia"/>
-  <img src="./assets/destacados/biblioteca/modo-manos.jpg" width="32%" alt="Modo manos"/>
+  <img src="./assets/destacados/plano-vivo/interfaz.jpg" width="32%" alt="Estudio: plano 2D y modelo 3D a la vez"/>
+  <img src="./assets/destacados/plano-vivo/amueblado-ia.jpg" width="32%" alt="Casa amueblada con IA"/>
+  <img src="./assets/destacados/plano-vivo/foto-realista.jpg" width="32%" alt="Del modelo 3D a la foto realista"/>
 <br/>
-<sub><b>Selección</b> estilo videojuego con el globo «¡Mi historia!» &nbsp;·&nbsp; <b>Ficha</b> con visor 3D y botón <b>Su historia</b> &nbsp;·&nbsp; <b>Modo manos</b>: agárrala con la cámara</sub>
+<sub><b>Estudio</b>: plano y 3D sincronizados &nbsp;·&nbsp; <b>Amueblado con IA</b> según cada ambiente &nbsp;·&nbsp; <b>Foto realista</b> comparada con el modelo</sub>
 </p>
 
-#### 📖 Cada personaje cuenta su historia
+[![Abrir](https://img.shields.io/badge/🚀_Abrir_Plano_Vivo-28866A?style=for-the-badge)](https://plano-vivo.fleremiasflemin.workers.dev/)
+[![Video](https://img.shields.io/badge/▶_Ver_video-E2479A?style=for-the-badge)](https://fleremiasflemin20-maker.github.io/fleremiasflemin20-maker/assets/destacados/plano-vivo.mp4)
+[![Tutorial](https://img.shields.io/badge/🎓_Tutorial_paso_a_paso-FFC23D?style=for-the-badge)](https://fleremiasflemin20-maker.github.io/fleremiasflemin20-maker/assets/destacados/plano-vivo-tutorial.mp4)
+[![Código](https://img.shields.io/badge/📂_Código-1D1D1F?style=for-the-badge&logo=github)](https://github.com/fleremiasflemin20-maker/plano-vivo)
 
-Al tocar «Su historia» se abre una página tipo manga para ese personaje: titular animado, capítulos (historia, estilo de pelea, la batalla, técnicas), onomatopeyas y la figura en 3D que se mueve con el scroll. Hay **16 personajes**, con los nombres del doblaje latino.
+<br/>
+
+<!-- ───────────── VERIQ · QA Y CIBERSEGURIDAD ───────────── -->
+
+<a href="https://fleremiasflemin20-maker.github.io/veriq-demo/"><img src="./assets/destacados/veriq.gif" width="100%" alt="VeriQ — recorrido por el panel: auditoría, pentest con Kali y contratos de alcance"/></a>
+
+### 🛡️ VeriQ — QA y ciberseguridad con Kali Linux
+
+Auditoría **QA automatizada** para apps **web, Android e iOS** (accesibilidad WCAG, rendimiento, errores, seguridad de cabeceras, análisis de APK) y ahora **pentest con Kali Linux**: VeriQ ejecuta las herramientas de Kali y traduce sus resultados a hallazgos del mismo informe profesional, con severidades y veredicto de lanzamiento.
+
+**Hecho para empresas, con la ética primero:** ninguna prueba activa se lanza sin un **contrato de alcance firmado** y el dominio **verificado** por DNS o archivo. Cada decisión, permitida o negada, queda en un **registro encadenado por hash** que detecta cualquier edición. Los perfiles van de reconocimiento pasivo a análisis profundo, siempre con límite de peticiones por segundo; nada de fuerza bruta ni denegación de servicio.
+
+`Node.js` · `Express` · `Playwright` · `Lighthouse` · `axe-core` · `Kali Linux (WSL / SSH)` · `nmap` · `nuclei` · `nikto` · `testssl` · `subfinder` · `httpx` · `ffuf` · `Supabase` · `Claude AI`
 
 <p align="center">
-  <img src="./assets/destacados/biblioteca/historia-goku.jpg" width="32%" alt="Historia de Goku SSJ"/>
-  <img src="./assets/destacados/biblioteca/historia-vegeta.jpg" width="32%" alt="Historia de Vegeta"/>
-  <img src="./assets/destacados/biblioteca/historia-broly.jpg" width="32%" alt="Historia de Broly"/>
+  <img src="./assets/destacados/veriq/auditar.jpg" width="32%" alt="Nueva auditoría: web, Android, iOS, código y pentest"/>
+  <img src="./assets/destacados/veriq/pentest.jpg" width="32%" alt="Pentest con Kali en WSL: todas las herramientas listas"/>
+  <img src="./assets/destacados/veriq/contratos.jpg" width="32%" alt="Contratos de alcance y registro de auditoría"/>
 <br/>
-  <img src="./assets/destacados/biblioteca/historia-trunks.jpg" width="32%" alt="Historia de Trunks"/>
-  <img src="./assets/destacados/biblioteca/historia-goku-ssj4.jpg" width="32%" alt="Historia de Goku SSJ4"/>
-  <img src="./assets/destacados/biblioteca/historia-goku-capitulo.jpg" width="32%" alt="Capítulo de la historia de Goku"/>
-<br/>
-<sub><b>Goku</b> · <b>Vegeta</b> · <b>Broly</b> · <b>Trunks</b> · <b>Goku SSJ4</b> · y un capítulo por dentro</sub>
+<sub><b>Auditar</b> web, Android, iOS y código &nbsp;·&nbsp; <b>Pentest</b> con Kali bajo control de alcance &nbsp;·&nbsp; <b>Contratos</b> y registro que niega lo no autorizado</sub>
 </p>
 
-[![Abrir](https://img.shields.io/badge/🚀_Abrir_la_Biblioteca-8A3CFF?style=for-the-badge)](https://fleremiasflemin20-maker.github.io/biblioteca-3d/)
-[![Video](https://img.shields.io/badge/▶_Ver_video-E2479A?style=for-the-badge)](https://fleremiasflemin20-maker.github.io/fleremiasflemin20-maker/assets/destacados/biblioteca-recorrido.mp4)
-[![Historia](https://img.shields.io/badge/📖_Historia_de_Goku-FFC23D?style=for-the-badge)](https://fleremiasflemin20-maker.github.io/biblioteca-3d/personaje/?id=saiyan-dorado-chibi-a)
-[![Código](https://img.shields.io/badge/📂_Código-1D1D1F?style=for-the-badge&logo=github)](https://github.com/fleremiasflemin20-maker/biblioteca-3d)
+[![Demo](https://img.shields.io/badge/🌐_Ver_demo-3B4CCA?style=for-the-badge)](https://fleremiasflemin20-maker.github.io/veriq-demo/)
+[![Video](https://img.shields.io/badge/▶_Ver_video-E2479A?style=for-the-badge)](https://fleremiasflemin20-maker.github.io/fleremiasflemin20-maker/assets/destacados/veriq.mp4)
+[![Auditoría](https://img.shields.io/badge/📅_Pedir_una_auditoría-0D7C5F?style=for-the-badge)](https://wa.me/593979523040)
+![Privado](https://img.shields.io/badge/código-privado-30363d?style=for-the-badge)
 
 <br/>
 
@@ -245,6 +231,72 @@ El panel es una de las 6 partes. Todas hablan con la misma **API** en tiempo rea
 
 <br/>
 
+<!-- ───────────── FLEMIN STUDIO 3D ───────────── -->
+
+<a href="https://flemin-studio-3d.fleremiasflemin.workers.dev/"><img src="./assets/destacados/flemin.gif" width="100%" alt="Flemin Studio 3D — demo en video"/></a>
+
+### ✂️ Flemin Studio 3D — tu modelo, en piezas perfectas para imprimir
+
+Motor de separación para impresión 3D que corre **entero en el navegador**. Abres un 3MF, GLB o STL y en segundos lo tienes partido en piezas cerradas: **por colores**, con **cortes y conectores**, incrustaciones y todo ordenado en la cama de tu impresora. Tus archivos nunca salen de tu computadora.
+
+`Three.js` · `Cloudflare Workers` · `3MF multicolor` · `STL por pieza` · `Bambu / Orca / CrealityPrint`
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/fleremiasflemin20-maker/flemin-studio-3d-web/main/promo/portada.png" width="32%" alt="Portada"/>
+  <img src="https://raw.githubusercontent.com/fleremiasflemin20-maker/flemin-studio-3d-web/main/promo/separador.png" width="32%" alt="Separador"/>
+  <img src="https://raw.githubusercontent.com/fleremiasflemin20-maker/flemin-studio-3d-web/main/promo/editor.png" width="32%" alt="Editor"/>
+<br/>
+<sub><b>Un clic</b>, cada color una pieza &nbsp;·&nbsp; <b>Cortes</b> con conectores &nbsp;·&nbsp; <b>Editor 3D</b> y plantillas</sub>
+</p>
+
+[![Abrir](https://img.shields.io/badge/🚀_Abrir_el_Studio-FF6A13?style=for-the-badge)](https://flemin-studio-3d.fleremiasflemin.workers.dev/)
+[![Video](https://img.shields.io/badge/▶_Ver_video-FFC23D?style=for-the-badge)](https://fleremiasflemin20-maker.github.io/fleremiasflemin20-maker/assets/destacados/flemin.mp4)
+[![Web](https://img.shields.io/badge/📂_Página_del_proyecto-1D1D1F?style=for-the-badge&logo=github)](https://github.com/fleremiasflemin20-maker/flemin-studio-3d-web)
+![Privado](https://img.shields.io/badge/motor-privado-30363d?style=for-the-badge)
+
+<br/>
+
+<!-- ───────────── BIBLIOTECA 3D ───────────── -->
+
+<a href="https://fleremiasflemin20-maker.github.io/biblioteca-3d/"><img src="./assets/destacados/biblioteca-recorrido.gif" width="100%" alt="Biblioteca 3D — recorrido en video por la tienda, la ficha, la historia de Goku y el Modo manos"/></a>
+
+### 🗿 Biblioteca 3D — la tienda de figuras que se juega como un videojuego
+
+**160 figuras en 15 secciones** que eliges como en una pantalla de selección de personajes: la pieza gira en 3D sobre su pedestal, la ves con **textura, arcilla o malla**, y la pides por **WhatsApp, Instagram o Telegram**. Las figuras de Dragon Ball tienen además **su propia historia** contada con scroll, y con el **Modo manos** la agarras con la cámara como si ya la tuvieras impresa.
+
+`React` · `Three.js` · `React Three Fiber` · `GSAP` · `MediaPipe` · `Vite` · `Tailwind` · `Cloudflare Workers`
+
+<p align="center">
+  <img src="./assets/destacados/biblioteca/seleccion.jpg" width="32%" alt="Pantalla de selección"/>
+  <img src="./assets/destacados/biblioteca/ficha-su-historia.jpg" width="32%" alt="Ficha con botón Su historia"/>
+  <img src="./assets/destacados/biblioteca/modo-manos.jpg" width="32%" alt="Modo manos"/>
+<br/>
+<sub><b>Selección</b> estilo videojuego con el globo «¡Mi historia!» &nbsp;·&nbsp; <b>Ficha</b> con visor 3D y botón <b>Su historia</b> &nbsp;·&nbsp; <b>Modo manos</b>: agárrala con la cámara</sub>
+</p>
+
+#### 📖 Cada personaje cuenta su historia
+
+Al tocar «Su historia» se abre una página tipo manga para ese personaje: titular animado, capítulos (historia, estilo de pelea, la batalla, técnicas), onomatopeyas y la figura en 3D que se mueve con el scroll. Hay **16 personajes**, con los nombres del doblaje latino.
+
+<p align="center">
+  <img src="./assets/destacados/biblioteca/historia-goku.jpg" width="32%" alt="Historia de Goku SSJ"/>
+  <img src="./assets/destacados/biblioteca/historia-vegeta.jpg" width="32%" alt="Historia de Vegeta"/>
+  <img src="./assets/destacados/biblioteca/historia-broly.jpg" width="32%" alt="Historia de Broly"/>
+<br/>
+  <img src="./assets/destacados/biblioteca/historia-trunks.jpg" width="32%" alt="Historia de Trunks"/>
+  <img src="./assets/destacados/biblioteca/historia-goku-ssj4.jpg" width="32%" alt="Historia de Goku SSJ4"/>
+  <img src="./assets/destacados/biblioteca/historia-goku-capitulo.jpg" width="32%" alt="Capítulo de la historia de Goku"/>
+<br/>
+<sub><b>Goku</b> · <b>Vegeta</b> · <b>Broly</b> · <b>Trunks</b> · <b>Goku SSJ4</b> · y un capítulo por dentro</sub>
+</p>
+
+[![Abrir](https://img.shields.io/badge/🚀_Abrir_la_Biblioteca-8A3CFF?style=for-the-badge)](https://fleremiasflemin20-maker.github.io/biblioteca-3d/)
+[![Video](https://img.shields.io/badge/▶_Ver_video-E2479A?style=for-the-badge)](https://fleremiasflemin20-maker.github.io/fleremiasflemin20-maker/assets/destacados/biblioteca-recorrido.mp4)
+[![Historia](https://img.shields.io/badge/📖_Historia_de_Goku-FFC23D?style=for-the-badge)](https://fleremiasflemin20-maker.github.io/biblioteca-3d/personaje/?id=saiyan-dorado-chibi-a)
+[![Código](https://img.shields.io/badge/📂_Código-1D1D1F?style=for-the-badge&logo=github)](https://github.com/fleremiasflemin20-maker/biblioteca-3d)
+
+<br/>
+
 <!-- ───────────── PORTAFOLIO ───────────── -->
 
 <table>
@@ -274,7 +326,6 @@ Mi portafolio con lenguaje de videojuego: atardecer estilo Vice City, HUD y una 
 
 | | Proyecto | Qué hace | |
 |:-:|---|---|:-:|
-| ✅ | **VeriQ** | Auditoría QA automatizada para apps web, Android e iOS, con informe profesional. | [Demo](https://fleremiasflemin20-maker.github.io/veriq-demo/) |
 | 🏘️ | **Conjuntos App** | Administración de conjuntos residenciales en Ecuador: alícuotas, Decreto 462, garita con QR. | [Demo](https://fleremiasflemin20-maker.github.io/conjuntos-app-demo/) |
 | 🖼️ | **Cuadros 3D Puzzle** | Convierte cualquier imagen en un cuadro en relieve de 4 piezas para imprimir. | [Abrir](https://fleremiasflemin20-maker.github.io/cuadros-3d-puzzle/) |
 | 💧 | **Bomba Tesla HDD** | Bomba sin álabes con platos de disco duro reciclado. Modelo paramétrico y visor 3D. | [Abrir](https://fleremiasflemin20-maker.github.io/bomba-tesla-hdd/) |
@@ -390,6 +441,7 @@ Archipiélago de fantasía renderizado solo con caracteres ASCII. Motor propio, 
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
 ![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
 
 **Backend & datos**
 
@@ -399,6 +451,10 @@ Archipiélago de fantasía renderizado solo con caracteres ASCII. Motor propio, 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socketdotio&logoColor=white)
 ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![Cloudflare D1](https://img.shields.io/badge/Cloudflare_D1-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
 **Mobile**
 
@@ -409,12 +465,23 @@ Archipiélago de fantasía renderizado solo con caracteres ASCII. Motor propio, 
 
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
+![Workers AI](https://img.shields.io/badge/Workers_AI-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![Llama](https://img.shields.io/badge/Llama_4-0467DF?style=flat-square&logo=meta&logoColor=white)
+![Mistral](https://img.shields.io/badge/Mistral-FA520F?style=flat-square&logoColor=white)
+
+**Ciberseguridad**
+
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=flat-square&logoColor=white)
+![Nuclei](https://img.shields.io/badge/Nuclei-1D1D1F?style=flat-square&logoColor=white)
+![OWASP](https://img.shields.io/badge/OWASP-000000?style=flat-square&logo=owasp&logoColor=white)
 
 **DevOps & herramientas**
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 ![Blender](https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
